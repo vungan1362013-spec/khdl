@@ -412,3 +412,30 @@ def main():
 
 if __name__ == "__main__":
     main()
+import os
+from dotenv import load_dotenv
+from google import genai
+
+# 1. Nạp API key bí mật từ file .env vào hệ thống
+load_dotenv()
+
+# 2. Khởi tạo kết nối với Gemini AI (Tự động nhận diện biến GEMINI_API_KEY trong file .env)
+client = genai.Client()
+
+print("--- ĐANG GỬI YÊU CẦU ĐẾN GEMINI AI ---")
+
+try:
+    # 3. Thử đặt câu hỏi phân tích dữ liệu cho AI
+    response = client.models.generate_content(
+        model='gemini-2.5-flash',
+        contents='Hãy đóng vai chuyên gia Khoa học dữ liệu, giải thích ngắn gọn thế nào là dữ liệu bị Anomaly (bất thường) trong tài chính?'
+    )
+    
+    # 4. In câu trả lời từ AI ra Terminal
+    print("\n[Gemini AI phản hồi]:")
+    print(response.text)
+
+except Exception as e:
+    print(f"\n Đã xảy ra lỗi: {e}")
+    print("Mẹo: Hãy kiểm tra lại xem mã key trong file .env đã chính xác chưa nhé.")
+    

@@ -1,0 +1,15 @@
+{% extends 'layout.html' %}
+{% block content %}
+<h2>Biểu đồ phân tích</h2>
+<p>Xem các biểu đồ trực quan của bộ dữ liệu tài chính.</p>
+<div class="row g-3 mt-3">
+  {% for image in images %}
+  <div class="col-md-6">
+    <div class="card mb-3">
+      <img src="/static/images/{{ image }}" class="card-img-top" alt="{{ image }}">
+      <div class="card-body"><p class="card-text text-center">{{ image }}</p></div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,91 +1,37 @@
 ================================================================================
-BÁO CÁO PHÂN TÍCH BỘ DỮ LIỆU BẤT THƯỜNG TRONG BÁO CÁO TÀI CHÍNH
+BÁO CÁO QUẢN LÝ DỮ LIỆU TÀI CHÍNH
 ================================================================================
-Ngày tạo báo cáo: 2026-05-12 21:02:02
-Ngôn ngữ: Tiếng Việt
+Ngày tạo: 2026-05-16 18:18:52
 
-TÓMSÁT ĐIỂM CHÍNH:
---------------------------------------------------------------------------------
-• Tổng số bản ghi: 4000
-• Trạng thái Normal: 2816 (70.4%)
-• Trạng thái High Risk: 383 (9.6%)
-• Trạng thái Anomaly: 801 (20.0%)
+Tổng quan:
+- Tổng số bản ghi: 4000
+- Normal: 2816 (70.4%)
+- Anomaly: 801 (20.0%)
+- High Risk: 383 (9.6%)
 
-1. THỐNG KÊ CƠ BẢN
-   - Số dòng: 4000
-   - Số cột: 14
-   - Giá trị thiếu: 0
+Top tương quan:
+- Current_Ratio <-> Gross_Margin: -0.0439
+- Cash_Flow_Investing <-> Debt_to_Equity: 0.0409
+- Net_Income <-> Gross_Margin: -0.0400
+- Cash_Flow_Operating <-> Return_on_Equity: -0.0375
+- Net_Income <-> Debt_to_Equity: -0.0366
+- Total_Assets <-> Gross_Margin: -0.0363
+- Current_Ratio <-> Return_on_Equity: -0.0287
+- Total_Liabilities <-> Revenue: 0.0284
+- Cash_Flow_Operating <-> Return_on_Assets: 0.0281
+- Net_Income <-> Return_on_Equity: 0.0246
 
-2. PHÂN TÍCH TRẠNG THÁI TÀI CHÍNH
-   Phân phối trạng thái:
-   - Normal: 2816 (70.4%)
-   - Anomaly: 801 (20.0%)
-   - High Risk: 383 (9.6%)
+Phân tích Anomaly so với Normal:
+- Cash_Flow_Financing: Anomaly=0.0356, Normal=-0.0123, Khác biệt=388.8%
+- Debt_to_Equity: Anomaly=-0.0297, Normal=0.0084, Khác biệt=451.5%
+- Cash_Flow_Operating: Anomaly=0.0114, Normal=-0.013, Khác biệt=187.9%
+- Return_on_Assets: Anomaly=-0.014, Normal=0.0017, Khác biệt=929.1%
+- Return_on_Equity: Anomaly=-0.0108, Normal=0.0034, Khác biệt=421.2%
+- Gross_Margin: Anomaly=0.0041, Normal=0.0175, Khác biệt=76.7%
+- Current_Ratio: Anomaly=-0.0022, Normal=-0.0149, Khác biệt=85.2%
+- Total_Liabilities: Anomaly=0.0183, Normal=0.006, Khác biệt=207.5%
 
-3. THỐNG KÊ MÔ TẢ CHI TIẾT
-       Total_Assets  Total_Liabilities      Revenue  Operating_Expenses    Net_Income  Cash_Flow_Operating  Cash_Flow_Investing  Cash_Flow_Financing  Current_Ratio  Debt_to_Equity  Gross_Margin  Return_on_Assets  Return_on_Equity
-count   4000.000000        4000.000000  4000.000000         4000.000000  4.000000e+03         4.000000e+03          4000.000000          4000.000000    4000.000000    4.000000e+03   4000.000000       4000.000000       4000.000000
-mean      -0.005905           0.011377     0.007162            0.010394 -1.017712e-02        -7.578544e-03            -0.007978             0.005358      -0.010991    9.963967e-05      0.011390          0.000916         -0.003855
-std        0.573732           0.580342     0.580387            0.564309  5.954172e-01         5.796381e-01             0.590192             0.575770       0.582855    5.809118e-01      0.572385          0.563232          0.582495
-min       -0.988913          -0.981405    -1.001615           -0.953852 -1.071817e+00        -1.033807e+00            -1.027799            -0.986707      -1.017428   -1.001916e+00     -0.973158         -0.964549         -1.016328
-25%       -0.507091          -0.491298    -0.489958           -0.485897 -5.124597e-01        -5.036501e-01            -0.515129            -0.493415      -0.521940   -4.993281e-01     -0.480680         -0.500062         -0.511331
-50%        0.000000           0.000000     0.000000            0.000000  1.000177e-16         7.185550e-17             0.000000             0.000000       0.000000    4.998172e-17      0.000000          0.000000          0.000000
-75%        0.492909           0.508702     0.510042            0.514103  4.875403e-01         4.963499e-01             0.484871             0.506585       0.478060    5.006719e-01      0.519320          0.499938          0.488669
-max        0.986393           1.035165     1.021218            0.987797  1.002506e+00         9.719261e-01             1.031456             1.014351       1.011886    1.006528e+00      0.998910          0.971085          1.011734
-
-4. PHÂN TÍCH TƯƠNG QUAN
-Top 10 tương quan cao nhất:
-   1. Current_Ratio <-> Gross_Margin: -0.0439
-   2. Cash_Flow_Investing <-> Debt_to_Equity: 0.0409
-   3. Net_Income <-> Gross_Margin: -0.0400
-   4. Cash_Flow_Operating <-> Return_on_Equity: -0.0375
-   5. Net_Income <-> Debt_to_Equity: -0.0366
-   6. Total_Assets <-> Gross_Margin: -0.0363
-   7. Current_Ratio <-> Return_on_Equity: -0.0287
-   8. Total_Liabilities <-> Revenue: 0.0284
-   9. Cash_Flow_Operating <-> Return_on_Assets: 0.0281
-   10. Net_Income <-> Return_on_Equity: 0.0246
-
-5. PHÂN TÍCH THEO NHÓM TRẠNG THÁI TÀI CHÍNH
-
-Normal:
-   Trung bình: {'Total_Assets': -0.005730617258396265, 'Total_Liabilities': 0.005962167053076645, 'Revenue': 0.005180022746998746, 'Operating_Expenses': 0.011000960847444716, 'Net_Income': -0.010493519819924267, 'Cash_Flow_Operating': -0.012983602467352372, 'Cash_Flow_Investing': -0.01145193506068824, 'Cash_Flow_Financing': -0.012322337710722995, 'Current_Ratio': -0.014920556625624963, 'Debt_to_Equity': 0.008447108047889796, 'Gross_Margin': 0.017512901644850934, 'Return_on_Assets': 0.001684219636501689, 'Return_on_Equity': 0.003353248067559307}
-
-High Risk:
-   Trung bình: {'Total_Assets': 0.015684548677479673, 'Total_Liabilities': 0.03664647137862939, 'Revenue': 0.03540839652641201, 'Operating_Expenses': 0.01959859051944899, 'Net_Income': -0.022374184099729855, 'Cash_Flow_Operating': -0.007551061178410922, 'Cash_Flow_Investing': 0.008993672637934564, 'Cash_Flow_Financing': 0.07212367459676754, 'Current_Ratio': -0.0004831740973346904, 'Debt_to_Equity': 0.0010239372554080412, 'Gross_Margin': -0.01834061214939048, 'Return_on_Assets': 0.026385436476009334, 'Return_on_Equity': -0.04239573316169227}
-
-Anomaly:
-   Trung bình: {'Total_Assets': -0.016842811654146216, 'Total_Liabilities': 0.01833139064151323, 'Revenue': 0.0006251380904049434, 'Operating_Expenses': 0.003861156412907863, 'Net_Income': -0.003232725976130942, 'Cash_Flow_Operating': 0.011410370116755721, 'Cash_Flow_Investing': -0.003880403608706835, 'Cash_Flow_Financing': 0.0355918331885125, 'Current_Ratio': -0.0022029808230503486, 'Debt_to_Equity': -0.029688721015110477, 'Gross_Margin': 0.004078153806348175, 'Return_on_Assets': -0.013963257299486656, 'Return_on_Equity': -0.01076904787423254}
-
-6. PHÂN TÍCH CHI TIẾT VỀ CÁC ANOMALY
-   Anomaly: 801 (20.0%)
-   High Risk: 383 (9.6%)
-   Normal: 2816 (70.4%)
-
-7. CÁC BIỂU ĐỒ ĐÃ TẠO
-   - Financial_Analysis_1.png
-   - Correlation_Matrix.png
-   - Distribution_Analysis.png
-   - Anomaly_Comparison.png
-
-
-================================================================================
-KẾT LUẬN VÀ KHUYẾN NGHỊ
-================================================================================
-
-1. PHÁT HIỆN BẤT THƯỜNG:
-   - Đã phát hiện 801 bản ghi bất thường (20.0%)
-   - 383 bản ghi có rủi ro cao
-
-2. KHUYẾN NGHỊ HÀNH ĐỘNG:
-   - Tiến hành kiểm tra chi tiết các bản ghi được đánh dấu là Anomaly
-   - Phân tích nguyên nhân dẫn đến các chỉ số bất thường
-   - Xây dựng quy trình kiểm soát chất lượng dữ liệu
-   - Cập nhật mô hình phân tích dự phòng
-
-3. HƯỚNG PHÁT TRIỂN TIẾP:
-   - Ứng dụng máy học để phân loại tự động
-   - Xây dựng hệ thống cảnh báo sớm
-   - Tích hợp dữ liệu bên ngoài để tăng độ chính xác
-
-================================================================================
+Kết luận:
+- Anomaly: 801
+- High Risk: 383
+- Normal: 2816
